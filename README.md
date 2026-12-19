@@ -1,9 +1,9 @@
 # audio_spectrum
 
-Ist eine kleine Anwendung, welche das Audio Spektrum der an die Audio-Out ausgegebenes Signal als Spektrum anzeigt.<br>
-Key Features: <br>
+Ist eine kleine Windows11 Anwendung, welche das Audio Spektrum der an die Audio-Out ausgegebene Signal als Spektrum anzeigt.<br>
+<b>Key Features:</b> <br>
 Immer im Vordergrund<br>
-Dynamikbereich<br>
-Peak-Haltezeit<br>
+Dynamikbereich änderbar<br>
+Peak-Haltezeit änderbar<br>
 <br>
 ![Screenshot](Screenshot.png)
